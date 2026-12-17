@@ -32,3 +32,6 @@ vendor/
 *.out
 *.synctex.gz
 *.toc
+
+.htaccess
+/index.php
