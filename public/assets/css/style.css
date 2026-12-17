@@ -1,0 +1,19 @@
+.status-ok {
+	color: #1b7f3b;
+	font-weight: 600;
+}
+
+.status-err {
+	color: #c62828;
+	font-weight: 600;
+}
+
+.logo {
+	display: block;
+	margin: 30px auto;
+	max-width: 200px;
+}
+
+.home {
+	text-align: center;
+}
